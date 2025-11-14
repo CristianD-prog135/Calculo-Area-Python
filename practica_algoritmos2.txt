@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------
+Problema: El usuario quiere saber el area de un circulo teniendo solo su radio
+-------------------------------------------------------------------------------
+
+Algoritmo:
+//1er Paso: Solicitar al usuario el radio del circulo
+
+//2do Paso: Calcular el area del circulo usando la formula area = π * radio^2
+
+//3er Paso: Mostrar al usuario el area calculada
+
+-------------------------------------------------------------------------------
+
+Pseudocodigo:
+*Inicio
+    1-Solicitar al usuario el radio del circulo
+    Mostrar mensaje "Ingrese el radio del circulo"
+    Leer el dato y asignarlo a la variable radio
+
+    2-Calcular el area del circulo usando la formula area = π * radio^2
+    Definir y asignar a la variable area el resultado de area = π * radio^2
+
+    3-Mostrar al usuario el resultado del area calculada
+    Mostrar mensaje "El area del circulo con radio", radio , "es: ", area
+
+FIN
+-------------------------------------------------------------------------------
+
+
+ENLACE DEL DIAGRAMA DE FLUJO DE DATOS: https://miro.com/welcomeonboard/aHlaZ3JWbXRLNnpFMTRPT3YzVmVJMHpFcGVPb0NyTGVYTm1UUVk2UDRHRG9Obm1sVHJWU1JaWkJqaDJWZFdmM3RyYXBtMmMzS0J2QjR5TnhyUVcxMjVWWXJOamxMNEJNbHlhNnBtMmJyczdaaUFLRmNHZm9wRkRuWWlHWHlPcjFhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=640142757933
